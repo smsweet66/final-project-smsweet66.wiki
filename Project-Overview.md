@@ -6,7 +6,7 @@ This project will be using the Yocto build system, specifically the scarthgap br
 # Hardware Platform
 This project targets the Raspberry Pi 0W device, which is supported by yocto.
 # Open Source Projects Used
-* [Poky](https://git.yoctoproject.org/)
+* [poky](https://git.yoctoproject.org/)
   - Yocto build system
 * [meta-raspberrypi](https://git.yoctoproject.org/meta-raspberrypi)
   - Provides support for the different Raspberry Pi devices
@@ -20,4 +20,4 @@ TBD
 TBD
 # Source Code Organization
 # Schedule Page
-![schedule](https://github.com/users/smsweet66/projects/1)
+[schedule](https://github.com/users/smsweet66/projects/1)
