@@ -6,11 +6,11 @@ This project will be using the Yocto build system, specifically the scarthgap br
 # Hardware Platform
 This project targets the Raspberry Pi 0W device, which is supported by yocto.
 # Open Source Projects Used
-* ![Poky](https://git.yoctoproject.org/)
+* [Poky](https://git.yoctoproject.org/)
 - Yocto build system
-* ![meta-raspberrypi](https://git.yoctoproject.org/meta-raspberrypi)
+* [meta-raspberrypi](https://git.yoctoproject.org/meta-raspberrypi)
 - Provides support for the different Raspberry Pi devices
-* ![meta-openembedded](https://github.com/openembedded/meta-openembedded)
+* [meta-openembedded](https://github.com/openembedded/meta-openembedded)
 - Provides support for networking and multimedia
 # Previously Discussed Content
 This project will borrow from assignment 6 for the build.sh file and the base layer structure, as well as assignment 8 for the basic device driver structure.
