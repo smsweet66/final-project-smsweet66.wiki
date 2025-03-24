@@ -1,6 +1,6 @@
 # Overview
 The goal of this project is to create a working network-attached thermometer that is able to upload temperature data to a Home Assistant server.
-![Raspberry Pi 0W](https://github.com/user-attachments/assets/dd703511-97fe-488f-821d-6d4f5ee2a6cc)
+![Raspberry Pi 0W](https://github.com/user-attachments/assets/40696f4c-eefd-43e8-8b75-2546858e4b7e)
 # Target Build System
 This project will be using the Yocto build system, specifically the scarthgap branch as it is very recent.
 # Hardware Platform
