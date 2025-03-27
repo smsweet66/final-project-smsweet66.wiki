@@ -15,9 +15,14 @@ This project targets the Raspberry Pi 0W device, which is supported by yocto.
 # Previously Discussed Content
 This project will borrow from assignment 6 for the build.sh file and the base layer structure, as well as assignment 8 for the basic device driver structure.
 # New Content
-TBD
+* REST API (Used for sending data to the Home Assistant server)
+* Rust (both the client and driver will be written in Rust)
 # Shared Material
-TBD
+The basis for the build system portion of this project and the build script were both made from my assignment 6 implementation.
 # Source Code Organization
+* [thermometer-client](https://github.com/smsweet66/thermometer-client)
+  * Reads data from thermometer-device-driver and sends data to Home Assistant server
+* [thermometer-device-driver](https://github.com/smsweet66/thermometer-device-driver)
+  * Measures temperature from external NTC thermistor
 # Schedule Page
 [schedule](https://github.com/users/smsweet66/projects/1)
