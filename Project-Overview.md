@@ -20,7 +20,7 @@ This project will borrow from assignment 6 for the build.sh file and the base la
 # Shared Material
 The basis for the build system portion of this project and the build script were both made from my assignment 6 implementation.
 # Source Code Organization
-* [build-repo](https://github.com/cu-ecen-aeld/final-project-smsweet66)
+* [build-repo](https://github.com/smsweet66/final-project-smsweet66)
   * Holds the build configuration for the project
 * [thermometer-client](https://github.com/smsweet66/thermometer-client)
   * Reads data from thermometer-device-driver and sends data to Home Assistant server
