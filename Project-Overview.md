@@ -2,18 +2,14 @@
 The goal of this project is to create a working network-attached thermometer that is able to upload temperature data to a Home Assistant server.
 ![Raspberry Pi 0W](https://github.com/user-attachments/assets/40696f4c-eefd-43e8-8b75-2546858e4b7e)
 # Target Build System
-This project will be using the Yocto build system, specifically the scarthgap branch as it is very recent.
+This project will be using the Buildroot build system.
 # Hardware Platform
-This project targets the Raspberry Pi 0W device, which is supported by yocto.
+This project targets the Raspberry Pi 0W device, which is supported by buildroot.
 # Open Source Projects Used
-* [poky](https://git.yoctoproject.org/)
-  - Yocto build system
-* [meta-raspberrypi](https://git.yoctoproject.org/meta-raspberrypi)
-  - Provides support for the different Raspberry Pi devices
-* [meta-openembedded](https://github.com/openembedded/meta-openembedded)
-  - Provides support for networking and multimedia
+* [buildroot](https://github.com/buildroot/buildroot)
+  - Buildroot build system
 # Previously Discussed Content
-This project will borrow from assignment 6 for the build.sh file and the base layer structure, as well as assignment 8 for the basic device driver structure.
+This project will borrow from assignment 4 for the build.sh file and the base layer structure, as well as assignment 8 for the basic device driver structure.
 # New Content
 * REST API (Used for sending data to the Home Assistant server)
 * Rust (both the client and driver will be written in Rust)
