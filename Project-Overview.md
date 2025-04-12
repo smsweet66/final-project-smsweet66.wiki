@@ -12,7 +12,7 @@ This project targets the Raspberry Pi 0W device, which is supported by buildroot
 This project will borrow from assignment 4 for the build.sh file and the base layer structure, as well as assignment 8 for the basic device driver structure.
 # New Content
 * REST API (Used for sending data to the Home Assistant server)
-* Rust (both the client and driver will be written in Rust)
+* Rust (the client will be written in rust)
 # Shared Material
 The basis for the build system portion of this project and the build script were both made from my assignment 6 implementation.
 # Source Code Organization
