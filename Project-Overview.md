@@ -8,6 +8,8 @@ This project targets the Raspberry Pi 0W device, which is supported by buildroot
 # Open Source Projects Used
 * [buildroot](https://github.com/buildroot/buildroot)
   - Buildroot build system
+* [rocket](https://rocket.rs/)
+  - HTTP server library for rust
 # Previously Discussed Content
 This project will borrow from assignment 4 for the build.sh file and the base layer structure, as well as assignment 8 for the basic device driver structure.
 # New Content
