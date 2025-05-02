@@ -15,3 +15,6 @@ My most difficult challenge when implementing this project were:
 * Overlay rootfs is great for anything not covered by configuration
 * Logging is great for debugging, even in kernel modules
 * Test GPIO configuration _before_ setting up the full circuit
+# Future Work
+* Solder Raspberry Pi 0 to pins for better connection
+* Add humidity sensor and corresponding HTTP endpoint
